@@ -7,7 +7,7 @@ A Python-based tactical breakdown built with free **StatsBomb Open Data** and `m
 ## Executive Summary
 * **Scoreline vs. xG:** Portugal 2-1 Czech Republic (1.84 vs 0.31 non-own-goal xG). The result matched the chance quality of both teams. Portugal clearly deserved to win based on the quality of their chances.
 * **Progression Pattern:** Portugal directed most final-third entries through the left flank, while Czech Republic relied more on direct balls on the right flank.
-* **In-Possession Structure:** Before the first substitution (62'), Ferreira and Mendes formed the highest-volume passing link, while Leao operated was the most isolated.
+* **In-Possession Structure:** Before the first substitution (62'), Ferreira and Mendes formed the highest-volume passing link, while Leao was the most isolated.
 
 ---
 
