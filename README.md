@@ -5,7 +5,7 @@ A Python-based tactical breakdown built with free **StatsBomb Open Data** and `m
 ---
 
 ## Executive Summary
-* **Scoreline vs. xG:** Portugal 2-1 Czech Republic (1.84 vs 0.31 non-own-goal xG). Portugal clearly out-created Czech Republic in shot quality, though Czechia stayed level until late.
+* **Scoreline vs. xG:** Portugal 2-1 Czech Republic (1.84 vs 0.31 non-own-goal xG). Portugal clearly out-created Czech Republic in shot quality, and even though their equalizer came from a Czech own goal they eventually won it late, deservingly so.
 * **Progression Pattern:** Portugal directed most final-third entries through the left flank, while Czech Republic relied more on direct balls down the right.
 * **In-Possession Structure:** Before Portugal's first substitution (62'), Pepe (Ferreira) and Mendes formed the highest-volume passing link, while Leão was the most isolated outfield player.
 
@@ -42,5 +42,5 @@ A Python-based tactical breakdown built with free **StatsBomb Open Data** and `m
 ---
 
 ## How to Reproduce
-```bash
+```bash```
 pip install pandas matplotlib mplsoccer statsbombpy
