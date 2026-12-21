@@ -42,5 +42,6 @@ A Python-based tactical breakdown built with free **StatsBomb Open Data** and `m
 ---
 
 ## How to Reproduce
-```bash```
+```bash
 pip install pandas matplotlib mplsoccer statsbombpy
+```
