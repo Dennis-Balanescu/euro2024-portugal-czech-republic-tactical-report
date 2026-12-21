@@ -28,7 +28,8 @@ A Python-based tactical breakdown built with free **StatsBomb Open Data** and `m
 ### 4. Pre-Substitution Pass Network (Portugal)
 ![Pass Network](pass_network.png)
 *Average open-play pass locations (nodes sized by pass volume) and combined passes between teammates (edges filtered to at least 5 passes) prior to the team's first substitution.*
-*Naming note: Ferreira, the deepest outfield player, is known as "Pepe", Ferreira in the midfield next to Fernandes is known as "Vitinha", Teixeira is known as Dalot and Aveiro is known as Cristiano Ronaldo.*
+
+(*Naming note: Ferreira, the deepest outfield player, is known as "Pepe", Ferreira in the midfield next to Fernandes is known as "Vitinha", Teixeira is known as Dalot and Aveiro is known as Cristiano Ronaldo.*)
 
 ---
 
