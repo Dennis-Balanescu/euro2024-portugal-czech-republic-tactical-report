@@ -17,11 +17,11 @@ A Python-based tactical breakdown built with free **StatsBomb Open Data** and `m
 ![Shot Map and xG](shot_map_xg.png)
 *Bubble size scales with StatsBomb xG; gold borders indicate goals. Penalty shootouts (period 5) and own goals are excluded from xG totals so finishing metrics stay clean.*
 
-### 2. Final-Third Pass Entries
+### 2. Final-Third Pass Entries (Portugal)
 ![Final-Third Pass Entries](final_third_entries.png)
 *Passes starting before `x = 80` and ending at or beyond `x = 80` (StatsBomb 120 × 80 pitch). Green = completed (`pass_outcome` is `NaN`); red = incomplete.*
 
-### 3. Pre-Substitution Pass Network
+### 3. Pre-Substitution Pass Network (Portugal)
 ![Pass Network](pass_network.png)
 *Average open-play pass locations (nodes sized by pass volume) and combined passes between teammates (edges filtered to at least 5 passes) prior to the team's first substitution.*
 
