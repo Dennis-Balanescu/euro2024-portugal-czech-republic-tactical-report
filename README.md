@@ -7,7 +7,7 @@ A Python-based tactical breakdown built with free **StatsBomb Open Data** and `m
 ## Executive Summary
 * **Scoreline vs. xG:** Portugal 2-1 Czech Republic (1.84 vs 0.31 non-own-goal xG). Portugal clearly out-created Czech Republic in shot quality, though Czechia stayed level until late.
 * **Progression Pattern:** Portugal directed most final-third entries through the left flank, while Czech Republic relied more on direct balls down the right.
-* **In-Possession Structure:** Before Portugal's first substitution (62'), Ferreira (known as Pepe) and Mendes formed the highest-volume passing link, while Leão operated most isolated from the primary combination hub.
+* **In-Possession Structure:** Before Portugal's first substitution (62'), Pepe (Ferreira) and Mendes formed the highest-volume passing link, while Leão was the most isolated outfield player.
 
 ---
 
@@ -21,9 +21,14 @@ A Python-based tactical breakdown built with free **StatsBomb Open Data** and `m
 ![Final-Third Pass Entries](final_third_entries.png)
 *Passes starting before `x = 80` and ending at or beyond `x = 80` (StatsBomb 120 × 80 pitch). Green = completed (`pass_outcome` is `NaN`); red = incomplete.*
 
-### 3. Pre-Substitution Pass Network (Portugal)
+### 3. Final-Third Pass Entries (Czech Republic)
+![Final-Third Pass Entries](final_third_entries_czech.png)
+*Passes starting before `x = 80` and ending at or beyond `x = 80` (StatsBomb 120 × 80 pitch). Green = completed (`pass_outcome` is `NaN`); red = incomplete.*
+
+### 4. Pre-Substitution Pass Network (Portugal)
 ![Pass Network](pass_network.png)
 *Average open-play pass locations (nodes sized by pass volume) and combined passes between teammates (edges filtered to at least 5 passes) prior to the team's first substitution.*
+*Naming note: Ferreira, the deepest outfield player, is known as "Pepe", Ferreira in the midfield next to Fernandes is known as "Vitinha", Teixeira is known as Dalot and Aveiro is known as Cristiano Ronaldo.*
 
 ---
 
